@@ -31,7 +31,9 @@ gem "thruster", require: false
 # ruby-marc library [https://github.com/ruby-marc/ruby-marc]
 gem "marc", "~> 1.3"
 
-gem 'nokogiri', '~> 1.18', '>= 1.18.10', force_ruby_platform: true
+# Compile nokogiri from source: its precompiled x86_64-linux-gnu gem requires glibc >= 2.29,
+# but our AlmaLinux 8 servers have glibc 2.28.
+gem 'nokogiri', force_ruby_platform: true
 
 # Rainbow for text coloring
 gem "rainbow", "~> 3.0"
