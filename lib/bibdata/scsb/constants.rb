@@ -68,6 +68,7 @@ module Bibdata::Scsb::Constants
     'off,fax',
     'off,mrr',
     'off,msr',
-    'off,mvr'
+    'off,mvr',
+    'off,pat'
   ].freeze
 end
